@@ -18,10 +18,11 @@ description: Turn words the user provides (English, Japanese or Korean) into Ank
 
 ## Card format (the user's rules)
 
-- **Front:** the word exactly as the user gave it. Do not add readings, translations or punctuation.
+- **Front:** the word exactly as the user gave it. Do not add translations or punctuation.
+- **Reading (Japanese words only):** if the word is Japanese and contains kanji, append its reading in hiragana in full-width parentheses on the front: `混ざる（まざる）`. English and Korean words get no reading.
 - **Back:** exactly ONE example sentence, as an HTML list in this shape:
   `<ul><li>🇯🇵 …</li><li>🇺🇸 …</li><li>🇰🇷 …</li></ul>` (three `<li>` lines, flag emoji first).
-- **Example choice:** only the most common usage of the word, in plain, simple language. NOT fun, NOT themed to the user's career or hobbies, and avoid other new or difficult words inside the example — the example must not teach extra vocabulary by accident.
+- **Example choice:** only the most common usage of the word, in plain, simple language. Avoid other new or difficult words inside the example — the example should not teach extra vocabulary by accident.
 - **Language order follows the word's own language, which goes first:**
   - Japanese word → 🇯🇵, 🇺🇸, 🇰🇷
   - English word → 🇺🇸, 🇯🇵, 🇰🇷
