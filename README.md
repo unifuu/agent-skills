@@ -10,6 +10,7 @@ A collection of agent skills.
 | [`anki-prompts-cards`](./anki/anki-prompts-cards) | Checks English prompts for grammar and unnatural expression, then turns fixes into Anki cards. |
 | [`anki-vocab-cards`](./anki/anki-vocab-cards) | Turns English or Japanese words into fill-in-the-blank Anki cards, one per core meaning. |
 | [`chapter-episode-list`](./chapter-episode-list) | Lists book chapters, game chapters, or anime episodes as an unchecked, numbered Markdown checklist. |
+| [`blog-sync-with-muse`](./muse/blog-sync-with-muse) | Syncs a note from an Obsidian Writing folder to a blog post, copying the body as-is and keeping only the blog frontmatter. |
 | [`day-check-with-muse`](./muse/day-check-with-muse) | Checks Apple Calendar, Obsidian daily notes, and Apple Reminders together, then provides a current and upcoming daily briefing. |
 
 ## Naming Rules
