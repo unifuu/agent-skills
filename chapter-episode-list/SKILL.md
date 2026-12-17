@@ -1,6 +1,6 @@
 ---
-name: chapter-episode-list
-description: List chapters of a book or game, or episodes of an anime, as a numbered markdown checklist with English titles. Use for any chapter list, episode list, or table of contents request.
+name: chapter-episode-list-with-muse
+description: List chapters of a book or game, or episodes of an anime, as a numbered markdown checklist with English titles. Use when the user asks for a chapter list, episode list, or table of contents.
 ---
 
 # Chapter and Episode List

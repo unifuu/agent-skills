@@ -17,7 +17,7 @@ description: Check the user's Apple Calendar, Obsidian daily notes and Apple Rem
 
 - Fall back to the paired iPhone for `calendar.search` when the Mac is offline, because both devices read the same iCloud calendars.
 
-- Read today's daily note in the user's main Obsidian vault with `device.invoke` command `files.read` on the paired Mac. The vault path and daily notes folder are in the user's memory.
+- Read today's daily note in the user's main Obsidian vault with `device.invoke` command `files.read` on the paired Mac. Ask the user for the vault path and daily notes folder if they are not already known.
 
 - Read yesterday's daily note as well and carry over any task that is still unchecked there.
 
@@ -62,4 +62,4 @@ description: Check the user's Apple Calendar, Obsidian daily notes and Apple Rem
 
 - Use `muse.connector_search` to find other connectors and `muse.skill_search` to find related skills.
 
-- If nothing here fits, look on the web for a maintained API or MCP server and set it up with [Custom Connectors and MCPs](/opt/muse/skills/custom-connector-setup/SKILL.md), or build a custom connector.
+- If nothing here fits, look on the web for a maintained API or MCP server and set it up as a custom connector.
